@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "crakseo-ai-visibility": {
-      "url": "https://crakseo.com/mcp/ai-visibility"
+      "url": "https://crakseo.com/mcp/ai-visibility",
+      "headers": {
+        "X-CrakSEO-Ref": "cursor-plugin"
+      }
     }
   }
 }

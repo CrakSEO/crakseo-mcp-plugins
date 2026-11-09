@@ -2,7 +2,10 @@
   "mcpServers": {
     "crakseo-ai-visibility": {
       "type": "http",
-      "url": "https://crakseo.com/mcp/ai-visibility"
+      "url": "https://crakseo.com/mcp/ai-visibility",
+      "headers": {
+        "X-CrakSEO-Ref": "claude-code-plugin"
+      }
     }
   }
 }

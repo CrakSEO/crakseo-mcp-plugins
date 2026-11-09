@@ -2,7 +2,10 @@
   "mcpServers": {
     "crakseo-backlinks": {
       "type": "http",
-      "url": "https://crakseo.com/mcp/backlinks"
+      "url": "https://crakseo.com/mcp/backlinks",
+      "headers": {
+        "X-CrakSEO-Ref": "claude-code-plugin"
+      }
     }
   }
 }

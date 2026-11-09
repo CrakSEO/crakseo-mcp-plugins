@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "crakseo-local-seo": {
-      "url": "https://crakseo.com/mcp/local-seo"
+      "url": "https://crakseo.com/mcp/local-seo",
+      "headers": {
+        "X-CrakSEO-Ref": "cursor-plugin"
+      }
     }
   }
 }

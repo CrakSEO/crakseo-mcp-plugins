@@ -2,7 +2,10 @@
   "mcpServers": {
     "crakseo-local-seo": {
       "type": "http",
-      "url": "https://crakseo.com/mcp/local-seo"
+      "url": "https://crakseo.com/mcp/local-seo",
+      "headers": {
+        "X-CrakSEO-Ref": "claude-code-plugin"
+      }
     }
   }
 }

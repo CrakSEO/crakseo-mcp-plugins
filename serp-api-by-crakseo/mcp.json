@@ -1,7 +1,10 @@
 {
   "mcpServers": {
     "crakseo-serp-api": {
-      "url": "https://crakseo.com/mcp/serp-api"
+      "url": "https://crakseo.com/mcp/serp-api",
+      "headers": {
+        "X-CrakSEO-Ref": "cursor-plugin"
+      }
     }
   }
 }
